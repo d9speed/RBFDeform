@@ -1,6 +1,6 @@
 bl_info = {
     "name": "RBF Deform",
-    "author": "D9speed / Claude",
+    "author": "D9speed",
     "version": (1, 0, 0),
     "blender": (4, 2, 0),
     "location": "View3D > Sidebar > RBF",
