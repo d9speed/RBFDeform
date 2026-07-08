@@ -36,7 +36,7 @@ C:\Users\<user>\AppData\Roaming\Blender Foundation\Blender\<ver>\scripts\addons\
 
 | パラメータ | 意味 |
 |---|---|
-| **Samples** | RBF サンプル予算。多いほど細部を拾うが遅くなる。既定 2000 で大抵十分 |
+| **Samples** | RBF サンプル予算。多いほど細部を拾うが遅くなる。既定 1000 で大抵十分 |
 | **Smoothing** | 変形場を滑らかに緩める。スカルプトやスキャン由来のノイジーなシェイプキーに |
 | **Falloff** | Global(滑らかに遠くまで伝播、既定)/ Local(一定半径で影響ゼロに) |
 | **Radius** | Local 時のみ。影響半径(平均サンプル間隔の倍数) |
@@ -108,3 +108,10 @@ blender --background --factory-startup --python-exit-code 1 --python tests/test_
 - `props.py` — Scene プロパティ(From/To/キーリスト)
 - `operators.py` — 転送オペレーター(F9 redo 対応)
 - `ui.py` — サイドバーパネル
+
+## Credits
+
+RBF Deform was inspired by the RBF retargeting implementation in
+[gret](https://github.com/greisane/gret) by greisane.
+
+This project is licensed under GPL-3.0.
